@@ -62,3 +62,12 @@
 
 
 -----------------------------------------------------------------------
+
+    GIT Build specific Modules:
+		mvn clean install -pl sub-module-name2,sub-module-name3
+
+		# Build dependencies (also make)
+			mvn clean install –pl sub-module-name2 –am
+
+		# Build dependents (also make dependents)
+			mvn clean install -pl sub-module-name2 –amd
