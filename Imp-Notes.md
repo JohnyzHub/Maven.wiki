@@ -28,6 +28,12 @@
 	                    -DarchetypeArtifactId=maven-archetype-webapp
 	                    -DinteractiveMode=false
 
+    java version properties setup in pom file:
+          <properties>
+            <maven.compiler.source>1.8</maven.compiler.source>
+            <maven.compiler.target>1.8</maven.compiler.target>
+          </properties
+
     List of Maven Plugins: https://maven.apache.org/plugins/index.html
 
     Few frequently in-use maven plugins:
