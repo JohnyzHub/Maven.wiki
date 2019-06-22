@@ -32,7 +32,7 @@
           <properties>
             <maven.compiler.source>1.8</maven.compiler.source>
             <maven.compiler.target>1.8</maven.compiler.target>
-          </properties
+          </properties>
 
     List of Maven Plugins: https://maven.apache.org/plugins/index.html
 
